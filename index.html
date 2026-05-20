@@ -5,53 +5,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
 </head>
 <style>
+    body {
+        /* font-style: Sans-Serif; */
+        font-family: 'Montserrat', sans-serif;
+    }
+
     .Topboxx {
         background-color: maroon;
-        height: 800px;
+        padding-bottom: 150px;
         clip-path: polygon(0% 0%,
                 100% 0%,
                 100% 83%,
                 83% 100%,
                 0% 100%);
     }
-    .topa {
-        margin: 12px;
-        padding: auto;
-    }
-
-    .topb {
-        margin: 12px;
-        padding: auto;
-    }
-
     .topbox span {
         display: flex;
     }
 
     .h1top {
         color: beige;
-        font-weight: bold;
-        font-size: 110px;
+        font-weight: 900;
+        font-size: 85px;
     }
 
     .h2top {
         font-size: auto;
-        font-weight: bold;
+        font-weight: 700;
         color: black;
-        font-size: 61px;
+        font-size: 40px;
+        margin-bottom: 40px;
     }
 
     .para {
         color: white;
-        font-size: 30px;
+        font-size: 23px;
+        font-weight: 400;
+        /* word-spacing: 2px; */
     }
 
     .topbox {
-
-
-        max-width: 85vw;
+        max-width: 80vw;
         margin: auto;
     }
 
@@ -120,13 +117,19 @@
         flex-direction: column;
 
     }
+
+    .topimg {
+        margin: 50px 10px;
+        /* padding:0 10px; */
+
+    }
 </style>
 
 <body>
     <div class="maincontainer">
         <section class="Topboxx">
             <div class="topbox">
-                <img width="110px" src="logo.png" alt="">
+                <img class="topimg" width="200px" src="logo.png" alt="">
                 <span class="h1top">
 
                     RED CARD 2018
@@ -139,58 +142,21 @@
                 </span>
                 <section class="topa">
 
-                    <span class="para">
-
-
-
-
-                        The Red Card is globally recognised as the leading annual report to assesses the most
-                    </span>
-                    <span class="para">
-
-
-
-                        influential European football clubs, leagues and players online in China. Now in its 7th
-                    </span>
-                    <span class="para">
-
-                        year, Red Card 2018 has
-                        been reimagined to include 5 additional awards to recognise
-                    </span>
-                    <span class="para">
-
-
-                        the many areas of digital performance in
-                        China, thereby taking the Red Card report to
-                    </span>
-                    <span class="para">
-
-
-                        a whole new level. Due to the nature and variety of
-                        these new categories, the winners
-                    </span>
-                    <span class="para">
-
-
-                        will be chosen by a panel of 6 industry experts, rather than by
-                        the traditional metrics
-                    </span>
-                    <span class="para">
-
-                        used to assess the three headline awards.
-                    </span>
-                </section>
-                <section class="topb">
-                    <span class="para">
+                    <p class="para">
+                        The Red Card is globally recognised as the leading annual report to assesses the most influential European football clubs, leagues and players online in China. Now in its 7th
+                        year, Red Card 2018 has been reimagined to include 5 additional awards to recognise
+                        the many areas of digital performance in China, thereby taking the Red Card report to
+                        a whole new level. Due to the nature and variety of these new categories, the winners
+                        will be chosen by a panel of 6 industry experts, rather than by the traditional metrics used to assess the three headline awards.
+                        </p>
+                    <p class="para">
 
                         This report aims to educate teams and organisations on how to improve their China
-                    </span>
 
-                    <span class="para">
 
                         digital strategy,
                         what today's Chinese fan wants and what works online in China.
-                    </span>
+                    </p>
                 </section>
             </div>
 
